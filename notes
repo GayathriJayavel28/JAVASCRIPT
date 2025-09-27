@@ -1,0 +1,56 @@
+JAVA SCRIPT
+-------------------
+data types (5) 
+1) object 
+2) string
+3) number
+4) undefined---var a unfedined itself a datatype. 
+   declare a variable without assign any value to create undefined. 
+5) boolean
+
+dclaration and definition
+Declare----variable name
+define-----value it is called definition
+
+logical operator
+
+&&--AND, ||--OR, !--NOT 
+
+
+concatination
+comparision--- =,==,===
+
+pre increament----- ++a
+post increament------ a++
+
+NULL VS undefined
+NULL---var b=null
+-Null is a value, not a datatype.datatype of null is object
+create a variable & define value null
+
+
+
+JAVASCRIPT Methods
+--push (last add)
+--pop( last remove)
+--shift( first add)
+--unshift( first remove)
+--slice (START , END)
+--splice(REMOVING OR REPLACING THE EXISTING )
+*--MAP(Create a new array  by appling a function to each element)--arr.map(x => x * 2);
+*--Filter(returns a new array with elements that pass the test)--arr.filter (x => x % 2 === 0);
+*--find()return the first element that match a condition.(find any one answer)
+*---findindex()
+--includes(true or false)
+--some(return true if any element pass the test)
+--every(return  true if all elements pass the test )
+--sort()
+--reverses()
+--concat(merge two arrays)
+--join(combaine all elements into a string)
+--indexof()
+
+
+
+
+
